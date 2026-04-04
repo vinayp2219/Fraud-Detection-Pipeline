@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.db
+
+# Data
+data/
+*.log
+
+# Docker Volumes
+namenode_data/
+datanode_data/
+
+# Checkpoint
+checkpoint/
+
+#VS Code
+.vscode /
+
+# Windows
+Thumbs.db
+desktop.ini
