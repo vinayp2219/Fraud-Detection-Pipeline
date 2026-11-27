@@ -22,3 +22,6 @@ checkpoint/
 # Windows
 Thumbs.db
 desktop.ini
+
+# Jar files
+*.jar
